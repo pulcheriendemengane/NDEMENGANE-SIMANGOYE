@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Annuaire des services · Commune d'Exempleville</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <p class="entete-nom">Commune d'Exempleville</p>
+    <p class="entete-note">Site fictif, créé pour un exercice. Toutes les données sont inventées.</p>
+  </header>
+
+  <main class="contenu">
+    <h1>Annuaire des services</h1>
+    <p>Trouvez le service municipal qui répond à votre demande.</p>
+
+    <form id="filtres" class="filtres">
+      <div class="champ">
+        <label for="categorie">Catégorie</label>
+        <select id="categorie" name="categorie">
+          <option value="toutes">Toutes les catégories</option>
+          <option value="État civil">État civil</option>
+          <option value="Social">Social</option>
+          <option value="Jeunesse">Jeunesse</option>
+          <option value="Urbanisme">Urbanisme</option>
+          <option value="Sport et culture">Sport et culture</option>
+          <option value="Environnement">Environnement</option>
+        </select>
+      </div>
+    </form>
+
+    <h2>Les services</h2>
+    <div id="resultats" class="resultats"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

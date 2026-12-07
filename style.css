@@ -1,0 +1,87 @@
+/* Annuaire des services : mise en page simple, lisible dès 320 pixels de large. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1f2328;
+  background: #ffffff;
+}
+
+.entete {
+  padding: 1rem;
+  color: #ffffff;
+  background: #1e3a5f;
+}
+
+.entete-nom {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.entete-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+}
+
+.contenu {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+select,
+input,
+button {
+  font: inherit;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #4b5563;
+  border-radius: 4px;
+  max-width: 100%;
+}
+
+.resultats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.fiche {
+  padding: 1rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+.fiche h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.fiche p {
+  margin: 0.25rem 0;
+}
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
