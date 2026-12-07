@@ -1,0 +1,384 @@
+[
+  {
+    "id": 1,
+    "nom": "État civil",
+    "categorie": "État civil",
+    "description": "Le service de l'état civil délivre les cartes d'identité et les passeports, sur rendez-vous. Il enregistre aussi les naissances, les mariages et les pacs, et remet les copies d'actes.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "etat-civil@exempleville.example",
+    "motsCles": [
+      "passeport",
+      "carte d'identité",
+      "acte de naissance",
+      "mariage",
+      "pacs",
+      "livret de famille"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 2,
+    "nom": "Centre communal d'action sociale",
+    "categorie": "Social",
+    "description": "Le centre communal d'action sociale aide les habitants qui traversent une période difficile. Il instruit les demandes d'aide et oriente vers les bons partenaires.",
+    "adresse": "2 rue des Tilleuls, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "ccas@exempleville.example",
+    "motsCles": [
+      "aide sociale",
+      "domiciliation",
+      "colis alimentaire",
+      "accompagnement"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 3,
+    "nom": "Point information jeunesse",
+    "categorie": "Jeunesse",
+    "description": "Le point information jeunesse renseigne les 15-25 ans sur les études, les métiers et les loisirs. On peut y préparer un CV ou chercher un job d'été.",
+    "adresse": "5 rue du Marché, 00000 Exempleville",
+    "horaires": "Du mardi au samedi, 9 h à 12 h 30 et 14 h à 18 h",
+    "courriel": "pij@exempleville.example",
+    "motsCles": [
+      "BAFA",
+      "job d'été",
+      "orientation",
+      "CV"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 4,
+    "nom": "Urbanisme et permis de construire",
+    "categorie": "Urbanisme",
+    "description": "Le service de l'urbanisme reçoit les demandes de permis de construire et les déclarations préalables de travaux. Un agent peut relire votre dossier avant le dépôt.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Le lundi, le mercredi et le vendredi, 9 h à 12 h",
+    "courriel": "urbanisme@exempleville.example",
+    "motsCles": [
+      "permis de construire",
+      "déclaration préalable",
+      "travaux",
+      "plan local d'urbanisme"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 5,
+    "nom": "Piscine municipale",
+    "categorie": "Sport et culture",
+    "description": "La piscine propose un bassin de 25 mètres et un petit bassin pour les enfants. Des leçons de natation sont données toute l'année.",
+    "adresse": "12 avenue des Sports, 00000 Exempleville",
+    "horaires": "Du mardi au samedi, 9 h à 12 h 30 et 14 h à 18 h",
+    "courriel": "piscine@exempleville.example",
+    "motsCles": [
+      "natation",
+      "bassin",
+      "leçons",
+      "aquagym"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 6,
+    "nom": "Collecte des déchets",
+    "categorie": "Environnement",
+    "description": "Le service de la collecte organise le ramassage des ordures ménagères et du tri. Il prend aussi rendez-vous pour l'enlèvement des encombrants.",
+    "adresse": "Centre technique, 8 rue de l'Usine, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "dechets@exempleville.example",
+    "motsCles": [
+      "poubelle",
+      "tri",
+      "encombrants",
+      "calendrier de collecte"
+    ],
+    "accessiblePMR": false
+  },
+  {
+    "id": 7,
+    "nom": "Élections",
+    "categorie": "État civil",
+    "description": "Le service des élections inscrit les habitants sur les listes électorales et enregistre les procurations. Il envoie les cartes électorales avant chaque scrutin.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "elections@exempleville.example",
+    "motsCles": [
+      "liste électorale",
+      "vote",
+      "procuration",
+      "carte électorale"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 8,
+    "nom": "Restauration scolaire",
+    "categorie": "Jeunesse",
+    "description": "Le service de la restauration scolaire inscrit les enfants à la cantine et publie les menus de la semaine. Les tarifs dépendent des revenus de la famille.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "restauration-scolaire@exempleville.example",
+    "motsCles": [
+      "cantine",
+      "menus",
+      "inscription",
+      "tarifs"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 9,
+    "nom": "Aide à domicile",
+    "categorie": "Social",
+    "description": "Le service d'aide à domicile accompagne les personnes âgées ou malades dans les gestes de la vie quotidienne. Il propose aussi le portage de repas.",
+    "adresse": "2 rue des Tilleuls, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "aide-domicile@exempleville.example",
+    "motsCles": [
+      "personnes âgées",
+      "portage de repas",
+      "téléassistance"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 10,
+    "nom": "Médiathèque",
+    "categorie": "Sport et culture",
+    "description": "La médiathèque prête des livres, des films et des disques. Elle organise des lectures pour les enfants le samedi matin.",
+    "adresse": "3 place des Arts, 00000 Exempleville",
+    "horaires": "Du mardi au samedi, 9 h à 12 h 30 et 14 h à 18 h",
+    "courriel": "mediatheque@exempleville.example",
+    "motsCles": [
+      "livres",
+      "prêt",
+      "lecture",
+      "animations"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 11,
+    "nom": "Espaces verts",
+    "categorie": "Environnement",
+    "description": "Le service des espaces verts entretient les parcs, les arbres et les massifs de la commune. Il anime aussi les jardins partagés.",
+    "adresse": "Centre technique, 8 rue de l'Usine, 00000 Exempleville",
+    "horaires": "Le lundi, le mercredi et le vendredi, 9 h à 12 h",
+    "courriel": "espaces-verts@exempleville.example",
+    "motsCles": [
+      "parcs",
+      "arbres",
+      "jardins partagés",
+      "fleurissement"
+    ],
+    "accessiblePMR": false
+  },
+  {
+    "id": 12,
+    "nom": "Accueil de loisirs",
+    "categorie": "Jeunesse",
+    "description": "L'accueil de loisirs reçoit les enfants de 3 à 11 ans le mercredi et pendant les vacances scolaires. Les inscriptions se font au plus tard une semaine avant.",
+    "adresse": "20 chemin des Écoliers, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "loisirs@exempleville.example",
+    "motsCles": [
+      "centre de loisirs",
+      "vacances scolaires",
+      "mercredi",
+      "activités"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 13,
+    "nom": "Affaires funéraires et cimetière",
+    "categorie": "État civil",
+    "description": "Ce service enregistre les décès et délivre les actes de décès. Il gère aussi les concessions du cimetière communal.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "funeraire@exempleville.example",
+    "motsCles": [
+      "décès",
+      "concession",
+      "cimetière",
+      "acte de décès"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 14,
+    "nom": "Logement",
+    "categorie": "Social",
+    "description": "Le service du logement aide à remplir une demande de logement social et suit les dossiers. Il informe aussi sur les droits des locataires.",
+    "adresse": "2 rue des Tilleuls, 00000 Exempleville",
+    "horaires": "Le lundi, le mercredi et le vendredi, 9 h à 12 h",
+    "courriel": "logement@exempleville.example",
+    "motsCles": [
+      "demande de logement",
+      "logement social",
+      "locataire"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 15,
+    "nom": "Atelier numérique jeunesse",
+    "categorie": "Jeunesse",
+    "description": "Atelier d'initiation au HTML : la balise <img> expliquée aux 12-17 ans. Les séances ont lieu le mercredi après-midi, sur inscription.",
+    "adresse": "5 rue du Marché, 00000 Exempleville",
+    "horaires": "Du mardi au samedi, 9 h à 12 h 30 et 14 h à 18 h",
+    "courriel": "atelier-numerique@exempleville.example",
+    "motsCles": [
+      "informatique",
+      "code",
+      "atelier",
+      "numérique"
+    ],
+    "accessiblePMR": false
+  },
+  {
+    "id": 16,
+    "nom": "Voirie et stationnement",
+    "categorie": "Urbanisme",
+    "description": "Le service de la voirie entretient les rues, les trottoirs et l'éclairage public. Signalez-lui un trou dans la chaussée ou un lampadaire éteint.",
+    "adresse": "Centre technique, 8 rue de l'Usine, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "voirie@exempleville.example",
+    "motsCles": [
+      "trottoir",
+      "stationnement",
+      "chaussée",
+      "éclairage public"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 17,
+    "nom": "Conservatoire de musique et de danse",
+    "categorie": "Sport et culture",
+    "description": "Le conservatoire propose des cours de musique et de danse dès 6 ans. Les inscriptions ouvrent en juin pour l'année suivante.",
+    "adresse": "3 place des Arts, 00000 Exempleville",
+    "horaires": "Du mardi au samedi, 9 h à 12 h 30 et 14 h à 18 h",
+    "courriel": "conservatoire@exempleville.example",
+    "motsCles": [
+      "musique",
+      "danse",
+      "cours",
+      "instrument"
+    ],
+    "accessiblePMR": false
+  },
+  {
+    "id": 18,
+    "nom": "Propreté urbaine",
+    "categorie": "Environnement",
+    "description": "Le service de la propreté nettoie les rues et enlève les tags. Il intervient aussi sur les dépôts sauvages signalés par les habitants.",
+    "adresse": "Centre technique, 8 rue de l'Usine, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "proprete@exempleville.example",
+    "motsCles": [
+      "tags",
+      "dépôts sauvages",
+      "nettoyage",
+      "balayage"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 19,
+    "nom": "Relais petite enfance",
+    "categorie": "Jeunesse",
+    "description": "Le relais petite enfance aide les parents à trouver un mode de garde pour leur enfant. Il accompagne aussi les assistantes et assistants maternels.",
+    "adresse": "20 chemin des Écoliers, 00000 Exempleville",
+    "horaires": "Le lundi, le mercredi et le vendredi, 9 h à 12 h",
+    "courriel": "petite-enfance@exempleville.example",
+    "motsCles": [
+      "assistante maternelle",
+      "garde d'enfants",
+      "crèche"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 20,
+    "nom": "Épicerie solidaire",
+    "categorie": "Social",
+    "description": "L'épicerie solidaire vend des produits du quotidien à petit prix, sur orientation d'un travailleur social. Elle propose aussi des ateliers de cuisine.",
+    "adresse": "9 rue de la Gare, 00000 Exempleville",
+    "horaires": "Le lundi, le mercredi et le vendredi, 9 h à 12 h",
+    "courriel": "epicerie-solidaire@exempleville.example",
+    "motsCles": [
+      "courses",
+      "petit budget",
+      "solidarité"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 21,
+    "nom": "Adresses et numérotation",
+    "categorie": "Urbanisme",
+    "description": "Ce service attribue les numéros des nouvelles maisons et tient à jour le nom des rues. Il délivre les certificats d'adresse.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Le lundi, le mercredi et le vendredi, 9 h à 12 h",
+    "courriel": "adresses@exempleville.example",
+    "motsCles": [
+      "numéro de rue",
+      "certificat d'adresse",
+      "nom de rue",
+      "parcelle"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 22,
+    "nom": "Gymnases et stades",
+    "categorie": "Sport et culture",
+    "description": "Le service des sports gère les gymnases et les stades de la commune. Les associations y réservent leurs créneaux d'entraînement.",
+    "adresse": "12 avenue des Sports, 00000 Exempleville",
+    "horaires": "Du lundi au vendredi, 8 h 30 à 12 h et 13 h 30 à 17 h",
+    "courriel": "sports@exempleville.example",
+    "motsCles": [
+      "salle de sport",
+      "réservation",
+      "associations sportives",
+      "stade"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 23,
+    "nom": "Conseil en architecture",
+    "categorie": "Urbanisme",
+    "description": "Un architecte conseil reçoit gratuitement les habitants qui préparent des travaux. Il donne un avis sur les façades, les couleurs et les matériaux.",
+    "adresse": "Hôtel de ville, 1 place de la Mairie, 00000 Exempleville",
+    "horaires": "Le premier jeudi du mois, 14 h à 17 h, sur rendez-vous",
+    "courriel": "architecture@exempleville.example",
+    "motsCles": [
+      "façade",
+      "rénovation",
+      "conseil gratuit",
+      "matériaux"
+    ],
+    "accessiblePMR": true
+  },
+  {
+    "id": 24,
+    "nom": "Maison de l'environnement",
+    "categorie": "Environnement",
+    "description": "La maison de l'environnement prête des composteurs et anime des balades nature. Elle aide les écoles à monter des projets sur le tri et l'eau.",
+    "adresse": "Parc des Étangs, 00000 Exempleville",
+    "horaires": "Du mardi au samedi, 9 h à 12 h 30 et 14 h à 18 h",
+    "courriel": "environnement@exempleville.example",
+    "motsCles": [
+      "compost",
+      "composteur",
+      "balades nature",
+      "sensibilisation"
+    ],
+    "accessiblePMR": true
+  }
+]
