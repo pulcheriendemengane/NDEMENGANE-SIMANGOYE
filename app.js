@@ -2,6 +2,9 @@
 // Charge data/services.json, filtre par catégorie et affiche une fiche par service.
 
 const URL_DONNEES = "data/services.json";
+const resulatDiv = document.querySelector(".resultats");
+const recherches = document.getElementById("recherche-input");
+const suggestions = document.querySelector(".suggestions");
 
 // Tous les services, chargés une seule fois au démarrage.
 let tousLesServices = [];
@@ -14,9 +17,13 @@ async function chargerServices() {
   return reponse.json();
 }
 
+function normaltexte(texte){
+  return texte.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
 function filtrerParCategorie(services, categorie) {
   const resultat = [];
-  for (let i = 1; i < services.length; i++) {
+  for (let i = 0; i < services.length; i++) {
     if (categorie === "toutes" || services[i].categorie === categorie) {
       resultat.push(services[i]);
     }
@@ -48,6 +55,9 @@ function creerFiche(service) {
 function afficherServices(services) {
   const zone = document.getElementById("resultats");
   zone.replaceChildren();
+  if(services.length === 0){
+    zone.textContent = "Aucun service ne correspond à la recherche.";
+  }else{}
   for (const service of services) {
     zone.appendChild(creerFiche(service));
   }
