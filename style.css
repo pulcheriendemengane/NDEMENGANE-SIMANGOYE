@@ -85,3 +85,9 @@ button {
   outline: 3px solid #1d4ed8;
   outline-offset: 2px;
 }
+
+.recherche{
+  position: relative;
+  width :20%;
+  margin-top: 23px;
+}
