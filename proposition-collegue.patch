@@ -1,0 +1,76 @@
+From faef4f1048abb849eb98dc99db1446a0438a6bcc Mon Sep 17 00:00:00 2001
+From: "Collègue (fictif)" <collegue@exemple.example>
+Date: Thu, 26 Nov 2026 10:00:00 +0100
+Subject: Afficher le détail d'un service au clic
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Au clic sur une fiche, le détail du service (description et horaires) s'ouvre sous la fiche.
+Un second clic le referme.
+
+Testé, ça marche.
+---
+ app.js     | 14 ++++++++++++++
+ index.html |  1 +
+ style.css  |  7 +++++++
+ 3 files changed, 22 insertions(+)
+
+diff --git a/app.js b/app.js
+index fe0ddd3..289dffe 100644
+--- a/app.js
++++ b/app.js
+@@ -42,9 +42,23 @@ function creerFiche(service) {
+   carte.appendChild(creerLigne("Adresse", service.adresse));
+   carte.appendChild(creerLigne("Courriel", service.courriel));
+   carte.appendChild(creerLigne("Accès en fauteuil roulant", service.accessiblePMR ? "oui" : "non"));
++
++  const detail = document.createElement("div");
++  detail.id = "detail-" + service.id;
++  detail.className = "detail";
++  detail.hidden = true;
++  carte.appendChild(detail);
++  carte.addEventListener("click", () => ouvrirDetail(service.id));
+   return carte;
+ }
+ 
++function ouvrirDetail(id) {
++  const service = tousLesServices.find((s) => s.id === id);
++  const detail = document.getElementById("detail-" + id);
++  detail.innerHTML = "<p>" + service.description + "</p><p>Horaires : " + service.horaires + "</p>";
++  detail.hidden = !detail.hidden;
++}
++
+ function afficherServices(services) {
+   const zone = document.getElementById("resultats");
+   zone.replaceChildren();
+diff --git a/index.html b/index.html
+index 4578dea..83a9313 100644
+--- a/index.html
++++ b/index.html
+@@ -15,6 +15,7 @@
+   <main class="contenu">
+     <h1>Annuaire des services</h1>
+     <p>Trouvez le service municipal qui répond à votre demande.</p>
++    <p>Cliquez sur une fiche pour voir le détail du service.</p>
+ 
+     <form id="filtres" class="filtres">
+       <div class="champ">
+diff --git a/style.css b/style.css
+index d7baccf..6f4148d 100644
+--- a/style.css
++++ b/style.css
+@@ -70,6 +70,13 @@ button {
+   border: 1px solid #d0d7de;
+   border-radius: 6px;
+   overflow-wrap: anywhere;
++  cursor: pointer;
++}
++
++.detail {
++  margin-top: 0.5rem;
++  padding-top: 0.5rem;
++  border-top: 1px dashed #d0d7de;
+ }
+ 
+ .fiche h3 {
