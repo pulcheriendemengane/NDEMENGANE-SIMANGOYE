@@ -42,7 +42,21 @@ function creerFiche(service) {
   carte.appendChild(creerLigne("Adresse", service.adresse));
   carte.appendChild(creerLigne("Courriel", service.courriel));
   carte.appendChild(creerLigne("Accès en fauteuil roulant", service.accessiblePMR ? "oui" : "non"));
+
+  const detail = document.createElement("div");
+  detail.id = "detail-" + service.id;
+  detail.className = "detail";
+  detail.hidden = true;
+  carte.appendChild(detail);
+  carte.addEventListener("click", () => ouvrirDetail(service.id));
   return carte;
+}
+
+function ouvrirDetail(id) {
+  const service = tousLesServices.find((s) => s.id === id);
+  const detail = document.getElementById("detail-" + id);
+  detail.innerHTML = "<p>" + service.description + "</p><p>Horaires : " + service.horaires + "</p>";
+  detail.hidden = !detail.hidden;
 }
 
 function afficherServices(services) {
