@@ -54,7 +54,10 @@ function creerFiche(service) {
 
 function afficherServices(services) {
   const zone = document.getElementById("resultats");
+  const nombreResultats = document.getElementById("nombre-resultats");
   zone.replaceChildren();
+
+  nombreResultats.textContent = services.length + " service(s) trouvé(s).";
   if(services.length === 0){
     zone.textContent = "Aucun service ne correspond à la recherche.";
   }else{}
