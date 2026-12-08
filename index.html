@@ -10,6 +10,11 @@
   <header class="entete">
     <p class="entete-nom">Commune d'Exempleville</p>
     <p class="entete-note">Site fictif, créé pour un exercice. Toutes les données sont inventées.</p>
+  <div class="recherche">
+      <input type="search" id="recherche-input" name ="q"placeholder="Rechercher un service..." autocomplete="off"/>
+      <div class="suggestions"></div>
+      <div class="resultats"></div>
+    </div>
   </header>
 
   <main class="contenu">
@@ -31,6 +36,7 @@
       </div>
     </form>
 
+    <p id="nombre-resultats" role="status" aria-live="polite"></p>
     <h2>Les services</h2>
     <div id="resultats" class="resultats"></div>
   </main>

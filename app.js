@@ -48,6 +48,9 @@ function creerFiche(service) {
 function afficherServices(services) {
   const zone = document.getElementById("resultats");
   zone.replaceChildren();
+  if(services.length === 0){
+    zone.textContent = "Aucun service ne correspond à la recherche.";
+  }else{}
   for (const service of services) {
     zone.appendChild(creerFiche(service));
   }
@@ -55,7 +58,28 @@ function afficherServices(services) {
 
 function mettreAJour() {
   const categorie = document.getElementById("categorie").value;
-  afficherServices(filtrerParCategorie(tousLesServices, categorie));
+  const texte = normaliser(recherches.value.trim());
+
+  const servicesCategorie = filtrerParCategorie(tousLesServices, categorie);
+  let resultats;
+
+  if(texte === ""){
+    resultats = servicesCategorie;
+  }else{
+
+    resultats = servicesCategorie.filter(service  => {
+    const nom = normaliser(service.nom);
+    const correspondanceNom = nom.includes(texte);
+    const correspondanceMotsCles = (service.motsCles || []).some(motCle => normaliser(motCle).includes(texte));
+    
+    return correspondanceNom || correspondanceMotsCles;
+  });
+}
+
+
+afficherServices(resultats);
+
+
 }
 
 async function demarrer() {
@@ -67,6 +91,7 @@ async function demarrer() {
     return;
   }
   document.getElementById("categorie").addEventListener("change", mettreAJour);
+  recherches.addEventListener("input", mettreAJour);
   // Le formulaire ne doit jamais recharger la page (touche Entrée dans un champ).
   document.getElementById("filtres").addEventListener("submit", (evenement) => evenement.preventDefault());
   mettreAJour();
