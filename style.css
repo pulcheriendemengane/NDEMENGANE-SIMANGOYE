@@ -91,3 +91,11 @@ button {
   width :20%;
   margin-top: 23px;
 }
+
+button:focus-visible{
+  outline: 3px solid #c27bb0;
+  outline-offset: 2px;
+  margin-top: 35px;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 5px #c27bb0;
+
+}

@@ -108,3 +108,8 @@ async function demarrer() {
 }
 
 demarrer();
+
+const boutonValider = document.getElementById("valider");
+boutonValider.addEventListener("click", () => {
+  console.log("Action de validation déclenchée")
+});
