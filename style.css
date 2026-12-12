@@ -70,6 +70,13 @@ button {
   border: 1px solid #d0d7de;
   border-radius: 6px;
   overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.detail {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed #d0d7de;
 }
 
 .fiche h3 {
